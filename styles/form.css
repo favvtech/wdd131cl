@@ -1,0 +1,315 @@
+/* styles/form.css */
+
+:root {
+    --primary-color: #3b113e;
+    --primary-hover: #581a5d;
+    --primary-light: #ece6ed;
+    --form-bg: #e3dbe4;
+    --input-bg: #ffffff;
+    --input-border: #b8acba;
+    --text-color: #2b1f2d;
+    --text-muted: #5e4f61;
+    --page-bg: #f7f5f8;
+    --star-color: #3b113e;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    font-family: var(--font-heading);
+    font-size: 1.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Main Layout */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+/* Form Container */
+.review-form {
+    background-color: var(--form-bg);
+    border: 1px solid #cfc4d1;
+    border-radius: 8px;
+    padding: 1.75rem 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-item {
+    margin-bottom: 1.25rem;
+}
+
+/* Labels */
+label,
+legend {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 0.35rem;
+}
+
+.sub-label,
+.optional {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* Form Inputs, Select, and Textarea */
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--text-color);
+    background-color: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 4px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(59, 17, 62, 0.2);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Fieldset Resets */
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Rating Group */
+.rating-group {
+    background-color: rgba(255, 255, 255, 0.45);
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    border: 1px solid rgba(184, 172, 186, 0.5);
+}
+
+.stars-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+    padding: 0 0.5rem;
+}
+
+.rating-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.rating-option label {
+    font-size: 1.15rem;
+    color: var(--star-color);
+    margin-bottom: 0;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.rating-option input[type="radio"] {
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+/* Useful Features Checkboxes */
+.features-group {
+    background-color: rgba(255, 255, 255, 0.45);
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    border: 1px solid rgba(184, 172, 186, 0.5);
+}
+
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin: 0.45rem 0;
+}
+
+.checkbox-option input[type="checkbox"] {
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.checkbox-option label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+/* Submit Button */
+.submit-item {
+    margin-top: 1.75rem;
+    margin-bottom: 0;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+    padding: 0.85rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+/* Confirmation Page (review.html) Styles */
+.confirmation-card {
+    background-color: #ffffff;
+    border: 1px solid #cfc4d1;
+    border-radius: 8px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-top: 1.5rem;
+}
+
+.confirmation-card h2 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+.confirmation-card p {
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
+    color: var(--text-color);
+}
+
+.counter-badge {
+    display: inline-block;
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.35rem;
+    padding: 0.35rem 1rem;
+    border-radius: 20px;
+    border: 1px solid #d4c7d6;
+}
+
+.action-link {
+    display: inline-block;
+    margin-top: 1.75rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-decoration: none;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.action-link:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+#lastModified {
+    color: #d1c4d3;
+    font-size: 0.85rem;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .review-form {
+        padding: 1.25rem 1rem;
+    }
+
+    .stars-container {
+        padding: 0;
+    }
+
+    .rating-option label {
+        font-size: 0.95rem;
+    }
+}
