@@ -1,0 +1,76 @@
+/* RoomScape Larger Viewport & Landscape Styles */
+
+/* Mobile Landscape and Small Tablets */
+@media screen and (min-width: 540px) {
+  .card-grid,
+  .pillar-grid,
+  .tips-grid,
+  .palette-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .choice-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablets and Desktops */
+@media screen and (min-width: 768px) {
+  .header-inner {
+    flex-wrap: nowrap;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .site-nav {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    padding-top: 0;
+    border-top: none;
+    gap: 1.5rem;
+  }
+
+  .site-nav a {
+    padding: 0.35rem 0.1rem;
+  }
+
+  .hero {
+    padding: 3.75rem 0;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr 1.12fr;
+    gap: 3rem;
+  }
+
+  .band {
+    padding: 3.5rem 0;
+  }
+
+  .feature-split {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2.5rem;
+  }
+
+  .cta-strip {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* Wide Desktops */
+@media screen and (min-width: 1024px) {
+  .card-grid,
+  .pillar-grid,
+  .palette-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .tips-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

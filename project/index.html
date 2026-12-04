@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoomScape | Interior Room Decoration &amp; Design Ideas</title>
+  <meta name="description" content="RoomScape shares warm, practical interior room decoration ideas, color combinations, furniture tips, and curated room inspirations for your home.">
+  <meta name="author" content="Favour Amoni">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/roomscape.css">
+  <link rel="stylesheet" href="styles/roomscape-large.css">
+  <script src="scripts/roomscape.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="RoomScape home">
+        <svg class="brand-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="3" y="4" width="22" height="20" stroke="currentColor" stroke-width="1.8" />
+          <path d="M11 24V12H17V24" stroke="currentColor" stroke-width="1.8" />
+          <line x1="17" y1="9" x2="21" y2="9" stroke="#B9785D" stroke-width="2" />
+        </svg>
+        <span>RoomScape</span>
+      </a>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="designs.html">Designs</a>
+        <a href="tips.html">Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="hero-accent" aria-hidden="true"></span>
+          <h1 id="hero-heading">Design Rooms You Love Coming Home To</h1>
+          <p>
+            Explore thoughtful living room, bedroom, kitchen, and dining room ideas built around warm natural colors,
+            balanced furniture layouts, and simple everyday styling.
+          </p>
+          <div class="hero-actions">
+            <a href="designs.html" class="btn btn-primary">Explore Room Designs</a>
+            <a href="tips.html" class="btn btn-secondary">Read Styling Tips</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=1000&amp;fm=webp&amp;q=80"
+            srcset="
+              https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=600&amp;fm=webp&amp;q=80 600w,
+              https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=1000&amp;fm=webp&amp;q=80 1000w,
+              https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=1400&amp;fm=webp&amp;q=80 1400w
+            "
+            sizes="(max-width: 767px) 92vw, 52vw"
+            width="1000"
+            height="625"
+            alt="Sunlit modern living room with a cream sofa, wooden coffee table, and natural indoor accents"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="featured-heading">Featured Room Designs</h2>
+          <p>Three signature spaces showcasing warm neutrals, natural wood tones, and everyday comfort.</p>
+        </div>
+        <div id="featured-rooms" class="card-grid"></div>
+      </div>
+    </section>
+
+    <section class="band band-cream" aria-labelledby="guides-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="guides-heading">Answers for Every Room</h2>
+          <p>Practical design principles to solve common decorating questions across your home.</p>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <h3>Comfortable Living Spaces</h3>
+            <p>
+              Layer soft textiles, warm ambient lamps, and conversational seating spacing so your living room feels
+              inviting without feeling crowded.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <h3>Harmonious Bedroom Colors</h3>
+            <p>
+              Pair warm cream walls with sage green bedding and terracotta accents to create a restful, grounded palette
+              that works in both bright and cozy rooms.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <h3>Smart Small-Room Layouts</h3>
+            <p>
+              Choose multi-purpose furniture, keep clear walking paths, and use wall-mounted mirrors to expand natural
+              light in compact rooms.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-tint" aria-labelledby="share-cta-heading">
+      <div class="container cta-strip">
+        <div>
+          <h2 id="share-cta-heading">Share Your Favorite Room Style</h2>
+          <p>Tell us which room and aesthetic inspires your home most, and save your personal design preferences.</p>
+        </div>
+        <a href="tips.html#share-style" class="btn btn-primary">Share Your Style</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="currentyear"></span> Favour Amoni | Nigeria | RoomScape</p>
+    <p><a href="references.html">Image &amp; Resource References</a></p>
+    <p id="lastModified" class="footer-meta"></p>
+  </footer>
+</body>
+
+</html>
